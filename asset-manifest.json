@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/new-financial-AIplatform/static/css/main.32a03732.css",
+    "main.js": "/new-financial-AIplatform/static/js/main.afe900b5.js",
+    "index.html": "/new-financial-AIplatform/index.html",
+    "main.32a03732.css.map": "/new-financial-AIplatform/static/css/main.32a03732.css.map",
+    "main.afe900b5.js.map": "/new-financial-AIplatform/static/js/main.afe900b5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.32a03732.css",
+    "static/js/main.afe900b5.js"
+  ]
+}
